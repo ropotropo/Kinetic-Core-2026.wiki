@@ -15,7 +15,7 @@ Kinetic Core is a playable spaceflight and spacecraft-design prototype. Players 
 | Play | **[Open the browser game](https://ropotropo.github.io/Kinetic-Core-2026/)** |
 | Presentation | **[English PDF in this repository](https://github.com/ropotropo/Kinetic-Core-2026/blob/main/presentation/Kinetic-Core-EN.pdf)** |
 | Original submitted presentation | [Exact URL already sent to the judges](https://github.com/ropotropo/Hakaton2026/blob/codex/final-presentations/presentation/Kinetic-Core-EN.pdf) |
-| Current game source | [v0.4.4 source snapshot](https://github.com/ropotropo/Kinetic-Core-2026/tree/main) |
+| Current game source | [v0.5.6 publication source](https://github.com/ropotropo/Kinetic-Core-2026/tree/main) |
 | Gameplay film | [Current published video](https://ropotropo.github.io/Kinetic-Core-2026/demo/) — completed film, maintained separately |
 | Downloads | [Portable game and Windows/Android previews](https://github.com/ropotropo/Kinetic-Core-2026/releases/tag/v0.4.4) |
 
